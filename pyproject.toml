@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rhizo-architectures"
+version = "0.2.0"
+description = "Neural architectures, topology-preserving loss functions, and ONNX export contracts for RHIZO-NET root phenotyping."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Bhavanam Rajendra Reddy"},
+    {name = "Boddu Saran", email = "saran.boddu777@gmail.com"},
+    {name = "Muthuraman Ramanathan"},
+    {name = "Palakurthi K S S S S Srihari Likith"},
+]
+dependencies = [
+    "torch>=2.0.0",
+    "numpy>=1.24.0",
+]
+
+[project.optional-dependencies]
+graph = ["torch_geometric>=2.4.0"]
+onnx = ["onnx>=1.14.0", "onnxruntime>=1.16.0"]
+dev = ["pytest>=7.4.0"]
+
+[tool.setuptools.packages.find]
+include = ["rhizo_architectures*"]
